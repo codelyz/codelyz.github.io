@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel OBD: leituras ao vivo, códigos de falha e alertas do seu carro</title>
+<meta name="description" content="Como usar o Painel OBD com um adaptador ELM327: conectar, montar o painel, ler códigos de falha, configurar alertas e usar no Android Auto.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <img src="img/icone.png" alt="">
+  <b>Painel OBD</b>
+  <nav><a href="#comecar">Começar</a><a href="#usar">Como usar</a><a href="#android-auto">Android Auto</a><a href="#problemas">Problemas</a><a href="privacidade.html">Privacidade</a></nav>
+</header>
+<main>
+
+<div class="hero">
+  <div>
+    <h1>Seu carro <span>ao vivo</span>, na palma da mão.</h1>
+    <p>Com um adaptador OBD2 ELM327, o Painel OBD mostra rotação, temperatura, bateria, consumo e mais de 60 leituras, explica os códigos de falha da luz de injeção e avisa antes que um problema vire prejuízo.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=br.com.sneakers.obd">Baixar na Google Play</a>
+    <a class="btn alt" href="#comecar">Como começar</a>
+  </div>
+  <img class="shot" src="img/painel.png" alt="Painel do app com mostradores de rotação, velocidade, temperatura da água e bateria">
+</div>
+
+<section>
+  <div class="cards">
+    <div class="card"><h3>Painel do seu jeito</h3><p>Mostradores em arco e ponteiro, barras, caixas de leitura e gráficos. Você escolhe o que aparece.</p></div>
+    <div class="card"><h3>Diagnóstico</h3><p>Códigos de falha em português, monitores de prontidão e aviso de sensores com defeito.</p></div>
+    <div class="card"><h3>Alertas</h3><p>Superaquecimento, bateria fraca, alternador, combustível na reserva, luz de injeção e mais.</p></div>
+  </div>
+</section>
+
+<section id="comecar">
+  <h2>O que você precisa</h2>
+  <p class="lead">Duas coisas: um carro com tomada OBD2 e um adaptador ELM327.</p>
+  <table>
+    <tr><th>Item</th><th>Detalhes</th></tr>
+    <tr><td>Carro com OBD2</td><td>No Brasil, praticamente todos os carros fabricados a partir de 2010 têm, e muitos anteriores também. A tomada fica embaixo do volante, perto dos pedais ou atrás de uma tampinha no painel.</td></tr>
+    <tr><td>Adaptador ELM327</td><td>Bluetooth, Bluetooth LE ("4.0") ou Wi-Fi. O app funciona com o original e com os genéricos mais vendidos (v1.5, v2.1, mini).</td></tr>
+    <tr><td>Celular</td><td>Android 8.0 ou mais novo. Para o Android Auto, um carro ou central multimídia compatível.</td></tr>
+  </table>
+
+  <h2 style="margin-top:34px">Primeira conexão</h2>
+  <div class="split">
+    <div>
+      <ol class="steps">
+        <li><b>Encaixe o adaptador</b> na tomada OBD do carro. A luz dele deve acender.</li>
+        <li><b>Ligue a ignição</b> (posição de painel aceso). O motor pode ficar desligado para conectar, mas várias leituras só aparecem com ele ligado.</li>
+        <li><b>Abra o Painel OBD</b> e toque em <b>Conectar adaptador</b>, o botão grande no topo da tela. Permita o acesso ao Bluetooth quando o app pedir.</li>
+        <li><b>Escolha o adaptador</b> na lista:
+          <ul>
+            <li><b>Bluetooth comum:</b> pareie antes nos ajustes de Bluetooth do Android. O nome costuma ser OBDII, V-LINK ou ELM327, e a senha 1234 ou 0000.</li>
+            <li><b>Bluetooth LE:</b> toque em Buscar; não precisa parear.</li>
+            <li><b>Wi-Fi:</b> conecte o celular à rede do adaptador (por exemplo, WiFi_OBDII) e use o endereço 192.168.0.10, porta 35000.</li>
+          </ul>
+        </li>
+        <li><b>Aguarde a busca do protocolo.</b> Na primeira vez pode levar de 5 a 20 segundos. O app lembra do resultado, e as próximas conexões são rápidas.</li>
+      </ol>
+      <div class="note">Sem adaptador por perto? Toque em <b>Testar sem adaptador</b> para usar o simulador e conhecer o app.</div>
+    </div>
+    <img src="img/conectar.png" alt="Tela inicial com o botão Conectar adaptador em destaque">
+  </div>
+</section>
+
+<section id="usar">
+  <h2>Como usar</h2>
+
+  <div class="split">
+    <div>
+      <h3>Montar o painel</h3>
+      <p>Na aba <b>Leituras</b>, toque na estrela de qualquer leitura para levá-la ao painel. No painel, toque no ícone de ajuste (no topo) e depois em um item para trocar o tipo de mostrador, a largura ou a posição.</p>
+      <p>A leitura fica verde quando está normal, amarela em atenção, vermelha em nível crítico e azul quando o motor ainda está frio.</p>
+      <h3>Leituras</h3>
+      <p>A aba Leituras mostra tudo o que o seu carro informa, ao vivo. Os filtros separam as leituras do veículo, as favoritas e as que estão com falha. Nem todo carro oferece todas as leituras: isso depende da ECU.</p>
+    </div>
+    <img src="img/leituras.png" alt="Lista de leituras com estrelas para escolher as favoritas">
+  </div>
+
+  <div class="split">
+    <div>
+      <h3>Códigos de falha</h3>
+      <p>Na aba <b>Diagnóstico</b>, toque em <b>Ler códigos</b>. Os códigos aparecem com a descrição em português:</p>
+      <ul>
+        <li><b>Confirmados:</b> acenderam a luz de injeção.</li>
+        <li><b>Pendentes:</b> a ECU detectou, mas ainda não confirmou.</li>
+        <li><b>Permanentes:</b> só somem depois que a própria ECU confirmar o conserto.</li>
+      </ul>
+      <p><b>Apagar códigos</b> apaga a luz de injeção, mas ela volta se o defeito continuar. Anote os códigos antes: eles ajudam o mecânico. Apagar também zera os monitores de prontidão, que se completam depois de alguns dias de uso.</p>
+      <h3>Leituras com falha</h3>
+      <p>O app percebe sensores que pararam de responder, valores impossíveis, leituras travadas e leituras que contradizem outras. Muitas vezes isso aparece antes de a ECU gravar um código.</p>
+    </div>
+    <img src="img/diagnostico.png" alt="Tela de diagnóstico com códigos de falha">
+  </div>
+
+  <div class="split">
+    <div>
+      <h3>Alertas</h3>
+      <p>Os alertas aparecem no topo do painel, como notificação e com som. Na aba <b>Alertas</b> dá para ligar e desligar cada um. Os limites padrão partem de faixas comuns; confira no manual a faixa do seu motor.</p>
+      <div class="note"><b>Segurança:</b> não mexa no celular dirigindo. Configure tudo com o carro parado e deixe os alertas avisarem você.</div>
+    </div>
+    <img src="img/alertas.png" alt="Tela de alertas com superaquecimento e alternador">
+  </div>
+</section>
+
+<section id="android-auto" class="wide">
+  <h2>Android Auto</h2>
+  <p class="lead">Com o celular ligado ao carro, o Painel OBD aparece na lista de apps do Android Auto.</p>
+  <img src="img/android-auto.png" alt="Painel OBD na tela do carro pelo Android Auto">
+  <div class="note pro"><b>Leituras ao vivo no carro são do Painel OBD Pro.</b> No plano grátis, o Android Auto mostra uma prévia de como o painel fica na tela do carro, sem leituras. Desbloqueie o Pro pelo celular, com o carro parado, e o painel do carro passa a mostrar tudo na hora.</div>
+  <p>O carro mostra as leituras do seu painel (até o limite da tela do carro, em geral 6) e os alertas. Para escolher o que aparece, monte o painel no celular.</p>
+</section>
+
+<section id="pro">
+  <h2>Painel OBD Pro</h2>
+  <p class="lead">Uma compra que desbloqueia tudo, pela Google Play.</p>
+  <table>
+    <tr><th>Grátis</th><th>Pro</th></tr>
+    <tr><td>Conexão com qualquer adaptador e todas as leituras ao vivo</td><td>Leituras ao vivo e alertas no Android Auto</td></tr>
+    <tr><td>Painel com até 6 leituras</td><td>Painel sem limite</td></tr>
+    <tr><td>Temas Neon Verde, Carbono e Claro</td><td>Todos os temas e qualquer cor de destaque</td></tr>
+    <tr><td>Códigos de falha e monitores de prontidão</td><td>Explicação das leituras com falha</td></tr>
+    <tr><td>Todos os alertas de segurança</td><td>Limite de cada alerta ajustável, alertas por voz e histórico</td></tr>
+  </table>
+  <p>Trocou de celular? Instale o app com a mesma conta Google e toque em <b>Restaurar compras</b> na tela do Pro.</p>
+</section>
+
+<section id="problemas">
+  <h2>Problemas comuns</h2>
+  <details><summary>O adaptador não aparece na lista</summary><p>Adaptadores Bluetooth comuns precisam ser pareados nos ajustes do Android antes. Os Bluetooth LE aparecem ao tocar em Buscar (no Android 11 ou anterior, a localização precisa estar ligada para a busca). Os Wi-Fi não aparecem na lista: conecte o celular à rede do adaptador e use a opção Wi-Fi.</p></details>
+  <details><summary>Conecta ao adaptador, mas fica em "Aguardando a ECU"</summary><p>Ligue a ignição. Se continuar, confira se o adaptador está bem encaixado. O app tenta a busca automática e, se ela falhar, testa protocolo por protocolo sozinho; isso pode levar até um minuto na primeira vez.</p></details>
+  <details><summary>Algumas leituras ficam com "--"</summary><p>Nem todo carro informa todas as leituras. Use o filtro "Do veículo" na aba Leituras para ver só as que o seu carro oferece. Várias leituras (rotação, sondas, consumo) só aparecem com o motor ligado.</p></details>
+  <details><summary>Meu adaptador é genérico e as leituras falham</summary><p>Ative <b>Ajustes › Conexão › Modo de compatibilidade</b> e reconecte. Ele desliga as otimizações de velocidade, que alguns adaptadores genéricos não aguentam. O app já faz isso sozinho quando percebe muitos erros.</p></details>
+  <details><summary>Troquei de carro e não conecta mais</summary><p>Toque em <b>Ajustes › Conexão › Esquecer o protocolo salvo</b>. O app vai procurar o protocolo do carro novo.</p></details>
+  <details><summary>As leituras são lentas</summary><p>A velocidade aparece em Diagnóstico, no cartão do veículo. Carros mais antigos (K-line) são naturalmente mais lentos. Deixar menos leituras no painel deixa as que ficam mais rápidas.</p></details>
+  <details><summary>O Painel OBD não aparece no Android Auto</summary><p>Atualize o Android Auto e confira se o app foi instalado pela Google Play. No carro, procure o ícone na lista de apps (pode ser preciso personalizar a lista nas configurações do Android Auto no celular).</p></details>
+</section>
+
+<section id="contato">
+  <h2>Suporte</h2>
+  <p>Encontrou um problema ou tem uma sugestão? Abra um chamado na <a href="https://github.com/SEU-USUARIO/SEU-REPOSITORIO/issues">página do projeto no GitHub</a>. Se o problema for com um adaptador, copie o trecho de <b>Ajustes › Registro da comunicação</b>: ele mostra o que o adaptador respondeu.</p>
+</section>
+
+</main>
+<footer>Painel OBD · <a href="privacidade.html">Política de privacidade</a> · Use com o carro parado. As leituras dependem do que a ECU do seu veículo informa.</footer>
+</body>
+</html>
